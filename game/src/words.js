@@ -1,0 +1,399 @@
+// The word list: plain common English words written out by hand for this game.
+// No dictionary was copied. Words are 3-8 letters, built mostly from common
+// letters so they can actually be spelled from the raining tiles.
+export const WORDS = [
+  // 3 letters
+  'ACT', 'ADD', 'AGE', 'AGO', 'AIR', 'ALL', 'AND', 'ANT', 'APE', 'APT', 'ARC', 'ARM', 'ART', 'ASH', 'ASK', 'ATE',
+  'BAD', 'BAG', 'BAR', 'BAT', 'BAY', 'BED', 'BEE', 'BEG', 'BET', 'BID', 'BIG', 'BIN', 'BIT', 'BOW', 'BOX', 'BOY',
+  'BUD', 'BUG', 'BUN', 'BUS', 'BUT', 'BUY', 'CAB', 'CAN', 'CAP', 'CAR', 'CAT', 'COD', 'COG', 'COP', 'COW', 'CRY',
+  'CUP', 'CUT', 'DAD', 'DAY', 'DEN', 'DEW', 'DID', 'DIE', 'DIG', 'DIM', 'DIP', 'DOG', 'DOT', 'DRY', 'DUE', 'EAR',
+  'EAT', 'EGG', 'EGO', 'ELK', 'ELM', 'END', 'ERA', 'EVE', 'EYE', 'FAN', 'FAR', 'FAT', 'FED', 'FEE', 'FEW', 'FIG',
+  'FIN', 'FIR', 'FIT', 'FIX', 'FLY', 'FOG', 'FOR', 'FUN', 'FUR', 'GAP', 'GAS', 'GEM', 'GET', 'GIG', 'GIN', 'GOT',
+  'GUM', 'GUN', 'GUT', 'GUY', 'GYM', 'HAM', 'HAS', 'HAT', 'HAY', 'HEN', 'HER', 'HEY', 'HID', 'HIM', 'HIP', 'HIS',
+  'HIT', 'HOG', 'HOP', 'HOT', 'HOW', 'HUB', 'HUE', 'HUG', 'HUT', 'ICE', 'ILL', 'INK', 'INN', 'ION', 'ITS', 'JAM',
+  'JAR', 'JAW', 'JET', 'JOB', 'JOY', 'JUG', 'JUT', 'KEG', 'KEN', 'KEY', 'KID', 'KIN', 'KIT', 'LAB', 'LAD', 'LAG',
+  'LAP', 'LAW', 'LAY', 'LEG', 'LET', 'LID', 'LIE', 'LIP', 'LIT', 'LOG', 'LOT', 'LOW', 'MAD', 'MAN', 'MAP', 'MAR',
+  'MAT', 'MAY', 'MEN', 'MET', 'MIX', 'MOM', 'MOP', 'MUD', 'MUG', 'NAP', 'NET', 'NEW', 'NIL', 'NOD', 'NOR', 'NOT',
+  'NOW', 'NUT', 'OAK', 'OAR', 'ODD', 'OFF', 'OIL', 'OLD', 'ONE', 'OPT', 'ORB', 'ORE', 'OUR', 'OUT', 'OWL', 'OWN',
+  'PAD', 'PAL', 'PAN', 'PAR', 'PAT', 'PAW', 'PAY', 'PEA', 'PEN', 'PER', 'PET', 'PIE', 'PIG', 'PIN', 'PIT', 'PLY',
+  'POD', 'POP', 'POT', 'PRY', 'PUB', 'PUN', 'PUP', 'PUT', 'RAG', 'RAM', 'RAN', 'RAP', 'RAT', 'RAW', 'RAY', 'RED',
+  'RIB', 'RID', 'RIG', 'RIM', 'RIP', 'ROB', 'ROD', 'ROT', 'ROW', 'RUB', 'RUG', 'RUM', 'RUN', 'RUT', 'SAD', 'SAG',
+  'SAP', 'SAW', 'SAY', 'SEA', 'SEE', 'SET', 'SEW', 'SHE', 'SHY', 'SIN', 'SIP', 'SIR', 'SIT', 'SIX', 'SKI', 'SKY',
+  'SLY', 'SOB', 'SOD', 'SON', 'SOW', 'SOY', 'SPA', 'SPY', 'STY', 'SUB', 'SUM', 'SUN', 'TAB', 'TAG', 'TAN', 'TAP',
+  'TEA', 'TEN', 'THE', 'TIE', 'TIN', 'TIP', 'TOE', 'TON', 'TOP', 'TOW', 'TOY', 'TRY', 'TUB', 'TUG', 'TWO', 'USE',
+  'VAN', 'VAT', 'VET', 'VIA', 'VOW', 'WAR', 'WAS', 'WAX', 'WAY', 'WEB', 'WED', 'WET', 'WHO', 'WHY', 'WIN', 'WIT',
+  'WON', 'YAK', 'YAM', 'YAP', 'YAW', 'YEN', 'YES', 'YET', 'YOU', 'ZIP', 'ZOO',
+  // 4 letters
+  'ABLE', 'ACID', 'AGED', 'ALSO', 'AREA', 'ARMY', 'AWAY', 'BABY', 'BACK', 'BAKE', 'BALL', 'BAND', 'BANK', 'BARE',
+  'BARK', 'BARN', 'BASE', 'BATH', 'BEAM', 'BEAN', 'BEAR', 'BEAT', 'BEEF', 'BEEN', 'BEER', 'BELL', 'BELT', 'BEND',
+  'BENT', 'BEST', 'BETA', 'BIAS', 'BIKE', 'BILL', 'BIRD', 'BITE', 'BLOW', 'BLUE', 'BOAT', 'BODY', 'BOIL', 'BOLD',
+  'BOLT', 'BOND', 'BONE', 'BOOK', 'BOOM', 'BOOT', 'BORE', 'BORN', 'BOSS', 'BOTH', 'BOWL', 'BULK', 'BULL', 'BUMP',
+  'BURN', 'BUSH', 'BUSY', 'CAKE', 'CALF', 'CALL', 'CALM', 'CAME', 'CAMP', 'CANE', 'CAPE', 'CARD', 'CARE', 'CART',
+  'CASE', 'CASH', 'CAST', 'CAVE', 'CELL', 'CENT', 'CHAP', 'CHAR', 'CHAT', 'CHEF', 'CHIN', 'CHIP', 'CITY', 'CLAD',
+  'CLAM', 'CLAN', 'CLAP', 'CLAW', 'CLAY', 'CLIP', 'CLUB', 'CLUE', 'COAL', 'COAT', 'CODE', 'COIL', 'COIN', 'COLD',
+  'COLT', 'COMB', 'COME', 'CONE', 'COOK', 'COOL', 'COPE', 'COPY', 'CORD', 'CORE', 'CORK', 'CORN', 'COST', 'COZY',
+  'CRAB', 'CREW', 'CRIB', 'CROP', 'CROW', 'CUBE', 'CULT', 'CURE', 'CURL', 'CUTE', 'DAMP', 'DARE', 'DARK', 'DART',
+  'DASH', 'DATA', 'DATE', 'DAWN', 'DAZE', 'DEAD', 'DEAL', 'DEAR', 'DEBT', 'DECK', 'DEED', 'DEEM', 'DEEP', 'DEER',
+  'DELL', 'DEMO', 'DENT', 'DENY', 'DESK', 'DIAL', 'DICE', 'DIED', 'DIET', 'DIME', 'DINE', 'DING', 'DIRT', 'DISC',
+  'DISH', 'DIVE', 'DOCK', 'DOES', 'DOLL', 'DOME', 'DONE', 'DOOM', 'DOOR', 'DOSE', 'DOVE', 'DOWN', 'DRAG', 'DRAW',
+  'DREW', 'DRIP', 'DROP', 'DRUM', 'DUCK', 'DUDE', 'DULL', 'DUMP', 'DUST', 'DUTY', 'EACH', 'EARL', 'EARN', 'EASE',
+  'EAST', 'EASY', 'ECHO', 'EDGE', 'EDIT', 'ELSE', 'EMIT', 'EPIC', 'EVEN', 'EVER', 'EVIL', 'EXAM', 'EXIT', 'FACE',
+  'FACT', 'FADE', 'FAIL', 'FAIR', 'FALL', 'FAME', 'FARM', 'FAST', 'FATE', 'FEAR', 'FEAT', 'FEED', 'FEEL', 'FEET',
+  'FELL', 'FELT', 'FERN', 'FILE', 'FILL', 'FILM', 'FIND', 'FINE', 'FIRE', 'FIRM', 'FISH', 'FIST', 'FIVE', 'FLAG',
+  'FLAP', 'FLAT', 'FLAW', 'FLEA', 'FLEE', 'FLEX', 'FLIP', 'FLOW', 'FOAM', 'FOIL', 'FOLD', 'FOLK', 'FOND', 'FONT',
+  'FOOD', 'FOOL', 'FOOT', 'FORD', 'FORE', 'FORK', 'FORM', 'FORT', 'FOUL', 'FOUR', 'FREE', 'FROG', 'FROM', 'FUEL',
+  'FULL', 'FUND', 'FUNK', 'GAIN', 'GALA', 'GAME', 'GATE', 'GAVE', 'GAZE', 'GEAR', 'GENE', 'GENT', 'GIFT', 'GIRL',
+  'GIVE', 'GLAD', 'GLAM', 'GLASS', 'GLEE', 'GLEN', 'GLOW', 'GLUE', 'GOAL', 'GOAT', 'GOLD', 'GOLF', 'GONE', 'GOOD',
+  'GORE', 'GOWN', 'GRAB', 'GRAM', 'GRAY', 'GRID', 'GRIN', 'GRIP', 'GRIT', 'GROW', 'GUEST', 'GUIDE', 'GULF', 'GUM',
+  'HAIR', 'HALE', 'HALF', 'HALL', 'HALO', 'HAND', 'HANG', 'HARD', 'HARM', 'HARP', 'HAT', 'HAUL', 'HAVE', 'HAWK',
+  'HAZE', 'HEAD', 'HEAL', 'HEAR', 'HEAT', 'HEEL', 'HELD', 'HELL', 'HELP', 'HEMP', 'HERB', 'HERD', 'HERE', 'HERO',
+  'HIDE', 'HIGH', 'HILL', 'HINT', 'HIRE', 'HOLD', 'HOLE', 'HOLY', 'HOME', 'HONE', 'HOOD', 'HOOK', 'HOPE', 'HORN',
+  'HOSE', 'HOST', 'HOUR', 'HUGE', 'HULL', 'HUNT', 'HURL', 'HUSH', 'ICON', 'IDEA', 'IDLE', 'INCH', 'INTO', 'IRON',
+  'ITEM', 'JAZZ', 'JOIN', 'JOKE', 'JUMP', 'JUNE', 'JURY', 'JUST', 'KEEN', 'KEEP', 'KEPT', 'KICK', 'KIND', 'KING',
+  'KISS', 'KITE', 'KNEE', 'KNEW', 'KNIT', 'KNOB', 'KNOT', 'KNOW', 'LACE', 'LACK', 'LADY', 'LAKE', 'LAMB', 'LAMP',
+  'LAND', 'LANE', 'LATE', 'LAZY', 'LEAD', 'LEAF', 'LEAK', 'LEAN', 'LEAP', 'LEFT', 'LEND', 'LENS', 'LENT', 'LESS',
+  'LIAR', 'LICK', 'LIFE', 'LIFT', 'LIKE', 'LILY', 'LIMA', 'LIME', 'LINE', 'LINK', 'LION', 'LIP', 'LIST', 'LIVE',
+  'LOAD', 'LOAN', 'LOCK', 'LOFT', 'LONG', 'LOOK', 'LOOM', 'LOOP', 'LORD', 'LOSE', 'LOSS', 'LOST', 'LOUD', 'LOVE',
+  'LUCK', 'LUNG', 'MADE', 'MAIL', 'MAIN', 'MAKE', 'MALE', 'MALL', 'MALT', 'MAMA', 'MANY', 'MAP', 'MARCH', 'MARE',
+  'MARK', 'MASS', 'MAST', 'MATE', 'MATH', 'MEAL', 'MEAN', 'MEAT', 'MEET', 'MELT', 'MEMO', 'MEND', 'MENU', 'MERE',
+  'MESS', 'MICE', 'MILD', 'MILE', 'MILK', 'MILL', 'MIND', 'MINE', 'MINT', 'MIST', 'MOAN', 'MOCK', 'MODE', 'MOLD',
+  'MOLE', 'MONK', 'MOOD', 'MOON', 'MOOR', 'MOST', 'MOTH', 'MOVE', 'MUCH', 'MULE', 'MUSE', 'MUST', 'MUTE', 'NAIL',
+  'NAME', 'NAPE', 'NAVY', 'NEAR', 'NEAT', 'NECK', 'NEED', 'NEST', 'NEWS', 'NEXT', 'NICE', 'NICK', 'NINE', 'NODE',
+  'NONE', 'NOON', 'NORM', 'NOSE', 'NOTE', 'NOUN', 'NOVA', 'NULL', 'NUMB', 'NUTS', 'OAK', 'OATH', 'OBEY', 'ODD',
+  'ODOR', 'OFF', 'OFTEN', 'OIL', 'OKAY', 'OLD', 'OLIVE', 'OMIT', 'ONCE', 'ONE', 'ONLY', 'ONTO', 'OPEN', 'OPAL',
+  'ORAL', 'OVAL', 'OVEN', 'OVER', 'OWE', 'OWED', 'OWL', 'OWN', 'PACE', 'PACK', 'PACT', 'PAGE', 'PAID', 'PAIL',
+  'PAIN', 'PAIR', 'PALE', 'PALM', 'PANE', 'PANG', 'PANT', 'PAPA', 'PARK', 'PART', 'PASS', 'PAST', 'PATH', 'PAVE',
+  'PAWN', 'PEAK', 'PEAR', 'PEAT', 'PEEK', 'PEEL', 'PEEP', 'PEER', 'PELT', 'PEND', 'PEN', 'PEST', 'PET', 'PICK',
+  'PIE', 'PIER', 'PIG', 'PILE', 'PILL', 'PIN', 'PINE', 'PINK', 'PINT', 'PIPE', 'PIT', 'PITY', 'PLAN', 'PLAY',
+  'PLEA', 'PLOT', 'PLOW', 'PLUG', 'PLUM', 'PLUS', 'POD', 'POEM', 'POET', 'POKE', 'POLE', 'POLL', 'POND', 'POOL',
+  'POOR', 'POPE', 'POP', 'PORT', 'POSE', 'POST', 'POT', 'POUR', 'POUT', 'PRAY', 'PREY', 'PRICE', 'PRIDE', 'PRIM',
+  'PRINT', 'PRIOR', 'PRISM', 'PRIZE', 'PROD', 'PROP', 'PROSE', 'PROUD', 'PROVE', 'PROW', 'PUFF', 'PULL', 'PULP',
+  'PULSE', 'PUMP', 'PUNCH', 'PURE', 'PUSH', 'PUT', 'QUAD', 'QUEEN', 'QUERY', 'QUEST', 'QUICK', 'QUIET', 'QUILT',
+  'QUIT', 'QUIZ', 'RACE', 'RACK', 'RAGE', 'RAID', 'RAIL', 'RAIN', 'RAKE', 'RANG', 'RANK', 'RANT', 'RARE', 'RASH',
+  'RATE', 'RAT', 'RAVE', 'RAY', 'READ', 'REAL', 'REAM', 'REAP', 'REAR', 'REBEL', 'REED', 'REEL', 'REIGN', 'REIN',
+  'RELY', 'RENT', 'REST', 'RIB', 'RICE', 'RICH', 'RIDE', 'RIDGE', 'RIFLE', 'RIGHT', 'RIGID', 'RIM', 'RING',
+  'RINSE', 'RIPE', 'RISE', 'RISK', 'RIVAL', 'RIVER', 'ROAD', 'ROAM', 'ROAR', 'ROAST', 'ROBE', 'ROBIN', 'ROCK',
+  'RODE', 'ROLE', 'ROLL', 'ROOF', 'ROOM', 'ROOT', 'ROPE', 'ROSE', 'ROT', 'ROUGH', 'ROUND', 'ROUTE', 'ROW', 'ROYAL',
+  'RUB', 'RUDE', 'RUG', 'RUIN', 'RULE', 'RUM', 'RUN', 'RUNG', 'RURAL', 'RUSH', 'RUST', 'SAD', 'SAFE', 'SAGA',
+  'SAGE', 'SAID', 'SAIL', 'SAINT', 'SALE', 'SALT', 'SAME', 'SAND', 'SANE', 'SANG', 'SANK', 'SAP', 'SARI', 'SAT',
+  'SAVE', 'SAW', 'SAY', 'SCALE', 'SCAN', 'SCAR', 'SCENE', 'SCENT', 'SCHOOL', 'SCOPE', 'SCORE', 'SCORN', 'SCOUT',
+  'SCRAP', 'SCREW', 'SEA', 'SEAL', 'SEAM', 'SEAT', 'SECT', 'SEED', 'SEEK', 'SEEM', 'SEEN', 'SEEP', 'SEER', 'SELL',
+  'SEND', 'SENT', 'SERVE', 'SET', 'SEVEN', 'SEW', 'SHADE', 'SHAFT', 'SHAKE', 'SHALL', 'SHAME', 'SHAPE', 'SHARE',
+  'SHARK', 'SHARP', 'SHAVE', 'SHAWL', 'SHE', 'SHEAR', 'SHED', 'SHEEP', 'SHEET', 'SHELF', 'SHELL', 'SHIFT', 'SHINE',
+  'SHIP', 'SHIRT', 'SHOCK', 'SHOE', 'SHONE', 'SHOOK', 'SHORE', 'SHORT', 'SHOT', 'SHOULD', 'SHOUT', 'SHOW', 'SHOWN',
+  'SHREW', 'SHRUG', 'SHUT', 'SHY', 'SICK', 'SIDE', 'SIGH', 'SIGHT', 'SIGN', 'SILK', 'SILL', 'SILLY', 'SIN', 'SING',
+  'SINK', 'SIN', 'SIP', 'SIR', 'SISTER', 'SIT', 'SITE', 'SIX', 'SIZE', 'SKATE', 'SKEW', 'SKI', 'SKID', 'SKILL',
+  'SKIN', 'SKIP', 'SKIRT', 'SKULL', 'SKY', 'SLAB', 'SLAM', 'SLANT', 'SLAP', 'SLATE', 'SLAVE', 'SLED', 'SLEEK',
+  'SLEEP', 'SLEET', 'SLEPT', 'SLICE', 'SLICK', 'SLIDE', 'SLIGHT', 'SLIM', 'SLIME', 'SLING', 'SLIP', 'SLIT', 'SLOPE',
+  'SLOW', 'SLY', 'SMALL', 'SMART', 'SMASH', 'SMELL', 'SMILE', 'SMITH', 'SMOKE', 'SMOOTH', 'SNAIL', 'SNAKE', 'SNEAK',
+  'SNOW', 'SOAP', 'SOB', 'SOCK', 'SODA', 'SOFA', 'SOFT', 'SOIL', 'SOLAR', 'SOLD', 'SOLE', 'SOLID', 'SOLVE', 'SOME',
+  'SON', 'SONG', 'SOON', 'SORE', 'SORT', 'SOUL', 'SOUND', 'SOUP', 'SOUR', 'SOUTH', 'SPACE', 'SPADE', 'SPAIN',
+  'SPANK', 'SPARE', 'SPARK', 'SPATE', 'SPEAK', 'SPEAR', 'SPECIAL', 'SPECK', 'SPEED', 'SPELL', 'SPEND', 'SPENT',
+  'SPICE', 'SPILL', 'SPIN', 'SPINE', 'SPIRIT', 'SPITE', 'SPLIT', 'SPOIL', 'SPOKE', 'SPOON', 'SPORT', 'SPOT',
+  'SPOUT', 'SPRAY', 'SPREAD', 'SPRING', 'SPUR', 'SQUAD', 'SQUARE', 'STACK', 'STAFF', 'STAGE', 'STAIN', 'STAIR',
+  'STAKE', 'STALE', 'STAND', 'STAR', 'STARE', 'START', 'STATE', 'STAY', 'STEAK', 'STEAL', 'STEAM', 'STEEL',
+  'STEEP', 'STEER', 'STEM', 'STEP', 'STERN', 'STICK', 'STIFF', 'STILL', 'STING', 'STIR', 'STOCK', 'STOLE',
+  'STONE', 'STOOD', 'STOOL', 'STOOP', 'STOP', 'STORE', 'STORM', 'STORY', 'STOVE', 'STRAIN', 'STRAP', 'STRAW',
+  'STRAY', 'STREAM', 'STREET', 'STRESS', 'STRETCH', 'STRICT', 'STRIDE', 'STRIKE', 'STRING', 'STRIP', 'STROKE',
+  'STRONG', 'STRUCK', 'STRUT', 'STUCK', 'STUDY', 'STUFF', 'STYLE', 'SUB', 'SUCH', 'SUDDEN', 'SUFFER', 'SUGAR',
+  'SUIT', 'SUITE', 'SUM', 'SUMMER', 'SUN', 'SUNG', 'SUNK', 'SUPER', 'SUPPORT', 'SUPPOSE', 'SURE', 'SURF',
+  'SURGE', 'SURPRISE', 'SURROUND', 'SURVEY', 'SUSPECT', 'SWAMP', 'SWAN', 'SWAP', 'SWARM', 'SWEAR', 'SWEAT',
+  'SWEEP', 'SWEET', 'SWELL', 'SWEPT', 'SWIM', 'SWING', 'SWITCH', 'SWORD', 'SWORE', 'SWORN', 'SYSTEM', 'TABLE',
+  'TACK', 'TAIL', 'TAKE', 'TALE', 'TALK', 'TALL', 'TAME', 'TANG', 'TANK', 'TAPE', 'TARGET', 'TASK', 'TASTE',
+  'TAX', 'TEA', 'TEACH', 'TEAM', 'TEAR', 'TECH', 'TEEN', 'TELL', 'TEMPER', 'TEMPLE', 'TEN', 'TEND', 'TENT',
+  'TERM', 'TEST', 'TEXT', 'THAN', 'THANK', 'THAT', 'THE', 'THEIR', 'THEM', 'THEN', 'THERE', 'THESE', 'THEY',
+  'THICK', 'THIEF', 'THIN', 'THING', 'THINK', 'THIRD', 'THIS', 'THORN', 'THOSE', 'THOUGH', 'THOUGHT', 'THREAD',
+  'THREAT', 'THREE', 'THREW', 'THROAT', 'THRONE', 'THROUGH', 'THROW', 'THUMB', 'THUS', 'TICK', 'TICKET', 'TIDE',
+  'TIE', 'TIER', 'TIGHT', 'TILL', 'TIME', 'TIN', 'TINT', 'TINY', 'TIP', 'TIRE', 'TIRED', 'TITLE', 'TOAST',
+  'TOE', 'TOGETHER', 'TOIL', 'TOKEN', 'TOLD', 'TOLL', 'TOMB', 'TONE', 'TONGUE', 'TONIGHT', 'TOO', 'TOOK', 'TOOL',
+  'TOOTH', 'TOP', 'TOPIC', 'TORN', 'TOTAL', 'TOUCH', 'TOUGH', 'TOUR', 'TOWARD', 'TOWER', 'TOWN', 'TOY', 'TRACE',
+  'TRACK', 'TRADE', 'TRAIL', 'TRAIN', 'TRAIT', 'TRAMP', 'TRAVEL', 'TRAY', 'TREAD', 'TREAT', 'TREE', 'TREND',
+  'TRIAL', 'TRIBE', 'TRICK', 'TRIED', 'TRIP', 'TROOP', 'TROPIC', 'TROUBLE', 'TRUCK', 'TRUE', 'TRUNK', 'TRUST',
+  'TRUTH', 'TRY', 'TUBE', 'TUCK', 'TUESDAY', 'TUFT', 'TUG', 'TULIP', 'TUMBLE', 'TUNE', 'TUNNEL', 'TURN', 'TUTOR',
+  'TWEED', 'TWELVE', 'TWENTY', 'TWICE', 'TWIG', 'TWIN', 'TWIST', 'TWO', 'TYPE', 'UGLY', 'UNCLE', 'UNDER',
+  'UNDER', 'UNION', 'UNIT', 'UNITED', 'UNLESS', 'UNTIL', 'UPON', 'UPPER', 'UPSET', 'URBAN', 'URGE', 'USAGE',
+  'USE', 'USED', 'USEFUL', 'USER', 'USUAL', 'UTILITY', 'VACANT', 'VACUUM', 'VAIN', 'VALID', 'VALLEY', 'VALUE',
+  'VAN', 'VARIETY', 'VARIOUS', 'VAST', 'VEHICLE', 'VELVET', 'VENDOR', 'VENTURE', 'VERBAL', 'VERIFY', 'VERSION',
+  'VERY', 'VESSEL', 'VETERAN', 'VIA', 'VICE', 'VICTIM', 'VICTORY', 'VIDEO', 'VIEW', 'VILLAGE', 'VINE', 'VIOLIN',
+  'VIRGIN', 'VIRTUE', 'VISION', 'VISIT', 'VISITOR', 'VISTA', 'VITAL', 'VIVID', 'VOCAL', 'VOICE', 'VOLUME',
+  'VOTE', 'VOYAGE', 'WAGE', 'WAIST', 'WAIT', 'WAKE', 'WALK', 'WALL', 'WAND', 'WANT', 'WAR', 'WARD', 'WARM',
+  'WARN', 'WASH', 'WASTE', 'WATCH', 'WATER', 'WAVE', 'WAX', 'WAY', 'WEAK', 'WEALTH', 'WEAPON', 'WEAR', 'WEAVE',
+  'WEB', 'WED', 'WEEK', 'WEEP', 'WEIGH', 'WEIRD', 'WELCOME', 'WELD', 'WELL', 'WENT', 'WERE', 'WEST', 'WET',
+  'WHALE', 'WHAT', 'WHEAT', 'WHEEL', 'WHEN', 'WHERE', 'WHICH', 'WHILE', 'WHIP', 'WHISPER', 'WHITE', 'WHO',
+  'WHOLE', 'WHOSE', 'WHY', 'WIDE', 'WIDOW', 'WIDTH', 'WILD', 'WILL', 'WIN', 'WIND', 'WINDOW', 'WINE', 'WING',
+  'WINNER', 'WINTER', 'WIPE', 'WIRE', 'WISE', 'WISH', 'WITH', 'WITNESS', 'WOLF', 'WOMAN', 'WOMEN', 'WONDER',
+  'WOOD', 'WOOL', 'WORD', 'WORK', 'WORKER', 'WORLD', 'WORRY', 'WORSE', 'WORST', 'WORTH', 'WOULD', 'WOUND',
+  'WOVEN', 'WRAP', 'WRECK', 'WRIST', 'WRITE', 'WRITER', 'WRITTEN', 'WRONG', 'WROTE', 'YARD', 'YEAR', 'YELLOW',
+  'YES', 'YET', 'YIELD', 'YOU', 'YOUNG', 'YOUR', 'YOUTH', 'ZERO', 'ZONE', 'ZOOM',
+  // 5-8 letters (a solid core of everyday words)
+  'ABOUT', 'ABOVE', 'ACROSS', 'ACTION', 'ACTIVE', 'ACTOR', 'ACTUAL', 'ADD', 'ADDRESS', 'ADMIT', 'ADOPT', 'ADULT',
+  'ADVICE', 'AFFAIR', 'AFFECT', 'AFRAID', 'AFTER', 'AFTERNOON', 'AGAIN', 'AGAINST', 'AGE', 'AGENT', 'AGREE', 'AHEAD',
+  'ALARM', 'ALBUM', 'ALERT', 'ALIKE', 'ALIVE', 'ALLOW', 'ALMOST', 'ALONE', 'ALONG', 'ALOUD', 'ALREADY', 'ALSO',
+  'ALTHOUGH', 'ALWAYS', 'AMAZE', 'AMONG', 'AMOUNT', 'AMUSE', 'ANCIENT', 'ANGER', 'ANGLE', 'ANGRY', 'ANIMAL',
+  'ANOTHER', 'ANSWER', 'ANYONE', 'ANYTHING', 'ANYWAY', 'APART', 'APPLE', 'APPLY', 'APPOINT', 'APPROACH', 'APRIL',
+  'ARCH', 'AREA', 'ARGUE', 'ARISE', 'ARM', 'ARMY', 'AROUND', 'ARRANGE', 'ARREST', 'ARRIVE', 'ARROW', 'ARTICLE',
+  'ARTIST', 'ASH', 'ASIDE', 'ASLEEP', 'ASPECT', 'ASSEMBLE', 'ASSESS', 'ASSIGN', 'ASSIST', 'ASSUME', 'ASSURE',
+  'ATTACH', 'ATTACK', 'ATTEMPT', 'ATTEND', 'ATTITUDE', 'ATTRACT', 'AUDIENCE', 'AUTHOR', 'AUTUMN', 'AVAILABLE',
+  'AVERAGE', 'AVOID', 'AWAKE', 'AWARD', 'AWARE', 'AWAY', 'AWFUL', 'BABY', 'BACK', 'BAD', 'BADGE', 'BAG', 'BAKE',
+  'BALANCE', 'BALL', 'BANANA', 'BAND', 'BANK', 'BAR', 'BARE', 'BARGAIN', 'BARREL', 'BARRIER', 'BASE', 'BASIC',
+  'BASKET', 'BATH', 'BATTLE', 'BAY', 'BEACH', 'BEAM', 'BEAN', 'BEAR', 'BEARD', 'BEAST', 'BEAT', 'BEAUTIFUL',
+  'BEAUTY', 'BECAME', 'BECAUSE', 'BECOME', 'BED', 'BEEF', 'BEEN', 'BEER', 'BEFORE', 'BEGAN', 'BEGIN', 'BEHAVE',
+  'BEHIND', 'BEING', 'BELIEF', 'BELIEVE', 'BELL', 'BELONG', 'BELOW', 'BELT', 'BENCH', 'BEND', 'BENEATH', 'BENEFIT',
+  'BERRY', 'BESIDE', 'BEST', 'BETTER', 'BETWEEN', 'BEYOND', 'BIBLE', 'BID', 'BIG', 'BILL', 'BILLION', 'BIND',
+  'BIRD', 'BIRTH', 'BIRTHDAY', 'BIT', 'BITE', 'BITTER', 'BLACK', 'BLADE', 'BLAME', 'BLANK', 'BLANKET', 'BLAST',
+  'BLAZE', 'BLEED', 'BLESS', 'BLIND', 'BLOCK', 'BLOOD', 'BLOOM', 'BLOW', 'BLUE', 'BOARD', 'BOAT', 'BODY', 'BOIL',
+  'BOLD', 'BOLT', 'BOMB', 'BOND', 'BONE', 'BONUS', 'BOOK', 'BOOST', 'BOOT', 'BORDER', 'BORE', 'BORN', 'BORROW',
+  'BOSS', 'BOTH', 'BOTHER', 'BOTTLE', 'BOTTOM', 'BOUGHT', 'BOUND', 'BOW', 'BOWL', 'BOX', 'BOY', 'BRAIN', 'BRANCH',
+  'BRAND', 'BRAVE', 'BREAD', 'BREAK', 'BREATH', 'BREEZE', 'BRICK', 'BRIDGE', 'BRIEF', 'BRIGHT', 'BRING', 'BROAD',
+  'BROKE', 'BROKEN', 'BRONZE', 'BROOK', 'BROOM', 'BROTHER', 'BROWN', 'BRUSH', 'BUBBLE', 'BUCKET', 'BUDGET',
+  'BUILD', 'BUILDING', 'BULB', 'BULK', 'BULL', 'BUMP', 'BUNCH', 'BURN', 'BURST', 'BURY', 'BUS', 'BUSH', 'BUSINESS',
+  'BUSY', 'BUT', 'BUTTER', 'BUTTON', 'BUY', 'BUYER', 'BY', 'CABIN', 'CABLE', 'CAKE', 'CALCULATE', 'CALL', 'CALM',
+  'CAMERA', 'CAMP', 'CAN', 'CANCEL', 'CANDY', 'CANNOT', 'CANVAS', 'CAP', 'CAPABLE', 'CAPITAL', 'CAPTAIN', 'CAR',
+  'CARBON', 'CARD', 'CARE', 'CAREER', 'CAREFUL', 'CARGO', 'CARPET', 'CARRY', 'CART', 'CASE', 'CASH', 'CAST',
+  'CASTLE', 'CAT', 'CATCH', 'CATTLE', 'CAUSE', 'CEASE', 'CEILING', 'CELEBRATE', 'CELL', 'CENTER', 'CENTRAL',
+  'CENTURY', 'CERTAIN', 'CHAIN', 'CHAIR', 'CHALK', 'CHANCE', 'CHANGE', 'CHANNEL', 'CHAOS', 'CHAPTER', 'CHARGE',
+  'CHARM', 'CHART', 'CHASE', 'CHEAP', 'CHECK', 'CHEESE', 'CHERRY', 'CHESS', 'CHEST', 'CHICKEN', 'CHIEF', 'CHILD',
+  'CHILL', 'CHIN', 'CHIP', 'CHOCOLATE', 'CHOICE', 'CHOOSE', 'CHOP', 'CHOSEN', 'CHURCH', 'CIRCLE', 'CITIZEN', 'CITY',
+  'CIVIL', 'CLAIM', 'CLASS', 'CLEAN', 'CLEAR', 'CLERK', 'CLEVER', 'CLICK', 'CLIENT', 'CLIFF', 'CLIMB', 'CLINIC',
+  'CLOCK', 'CLOSE', 'CLOTH', 'CLOUD', 'CLUB', 'COACH', 'COAL', 'COAST', 'COAT', 'CODE', 'COFFEE', 'COIN', 'COLD',
+  'COLLAR', 'COLLECT', 'COLLEGE', 'COLOR', 'COLUMN', 'COMB', 'COMBAT', 'COMBINE', 'COME', 'COMFORT', 'COMIC',
+  'COMMAND', 'COMMENT', 'COMMON', 'COMPANY', 'COMPARE', 'COMPETE', 'COMPLETE', 'COMPLEX', 'COMPOSE', 'COMPUTER',
+  'CONCEPT', 'CONCERN', 'CONCERT', 'CONCLUDE', 'CONDITION', 'CONDUCT', 'CONFERENCE', 'CONFIDENT', 'CONFIRM',
+  'CONFLICT', 'CONFUSE', 'CONGRESS', 'CONNECT', 'CONSIDER', 'CONSIST', 'CONSTANT', 'CONSTRUCT', 'CONTACT',
+  'CONTAIN', 'CONTENT', 'CONTEST', 'CONTEXT', 'CONTINUE', 'CONTRACT', 'CONTROL', 'CONVERT', 'COOK', 'COOL',
+  'COPE', 'COPY', 'CORE', 'CORN', 'CORNER', 'CORRECT', 'COST', 'COTTON', 'COUCH', 'COULD', 'COUNT', 'COUNTRY',
+  'COUNTY', 'COUPLE', 'COURAGE', 'COURSE', 'COURT', 'COVER', 'CRACK', 'CRAFT', 'CRASH', 'CRAZY', 'CREAM', 'CREATE',
+  'CREDIT', 'CREEK', 'CREW', 'CRIME', 'CRISIS', 'CRITERIA', 'CRITIC', 'CROP', 'CROSS', 'CROWD', 'CRUCIAL', 'CRY',
+  'CULTURE', 'CUP', 'CURE', 'CURIOUS', 'CURRENT', 'CURTAIN', 'CURVE', 'CUSTOM', 'CUT', 'CYCLE', 'DAILY', 'DAMAGE',
+  'DANCE', 'DANGER', 'DARE', 'DARK', 'DATA', 'DATE', 'DAUGHTER', 'DAWN', 'DAY', 'DEAD', 'DEAL', 'DEAR', 'DEBATE',
+  'DEBT', 'DECADE', 'DECIDE', 'DECISION', 'DECLARE', 'DECREASE', 'DEED', 'DEEP', 'DEER', 'DEFEAT', 'DEFEND',
+  'DEFINE', 'DEGREE', 'DELAY', 'DELIVER', 'DEMAND', 'DEMOCRACY', 'DENY', 'DEPEND', 'DEPOSIT', 'DEPTH', 'DERIVE',
+  'DESCRIBE', 'DESERT', 'DESIGN', 'DESK', 'DESPITE', 'DETAIL', 'DETECT', 'DETERMINE', 'DEVELOP', 'DEVICE', 'DEVOTE',
+  'DIAGRAM', 'DIAL', 'DIAMOND', 'DIARY', 'DID', 'DIE', 'DIET', 'DIFFER', 'DIGITAL', 'DIMENSION', 'DINNER', 'DIRECT',
+  'DIRTY', 'DISABLE', 'DISCOVER', 'DISCUSS', 'DISEASE', 'DISH', 'DISK', 'DISPLAY', 'DISTANCE', 'DISTINCT',
+  'DISTRICT', 'DITCH', 'DIVE', 'DIVIDE', 'DO', 'DOCTOR', 'DOG', 'DOLL', 'DOLLAR', 'DOMAIN', 'DOOR', 'DOSE',
+  'DOUBLE', 'DOUBT', 'DOUGH', 'DOWN', 'DOZEN', 'DRAFT', 'DRAG', 'DRAIN', 'DRAMA', 'DRAW', 'DREAM', 'DRESS',
+  'DRIFT', 'DRILL', 'DRINK', 'DRIVE', 'DRIVER', 'DROP', 'DROWN', 'DRUM', 'DRY', 'DUCK', 'DUE', 'DULL', 'DUMP',
+  'DURING', 'DUST', 'DUTY', 'DWELL', 'EACH', 'EAGER', 'EAGLE', 'EAR', 'EARLY', 'EARN', 'EARTH', 'EASE', 'EAST',
+  'EASY', 'EAT', 'ECHO', 'EDGE', 'EDITOR', 'EDUCATE', 'EFFECT', 'EFFORT', 'EGG', 'EIGHT', 'EITHER', 'ELBOW',
+  'ELDER', 'ELECT', 'ELEMENT', 'ELEPHANT', 'ELEVATOR', 'ELIGIBLE', 'ELSE', 'ELSEWHERE', 'EMBARK', 'EMBRACE',
+  'EMERGE', 'EMOTION', 'EMPHASIS', 'EMPLOY', 'EMPTY', 'ENABLE', 'ENCOUNTER', 'END', 'ENEMY', 'ENERGY', 'ENGAGE',
+  'ENGINE', 'ENGINEER', 'ENGLAND', 'ENGLISH', 'ENHANCE', 'ENJOY', 'ENOUGH', 'ENSURE', 'ENTER', 'ENTERPRISE',
+  'ENTIRE', 'ENTRANCE', 'ENTRY', 'ENVELOPE', 'ENVIRONMENT', 'EQUAL', 'EQUIPMENT', 'ERROR', 'ESCAPE', 'ESPECIALLY',
+  'ESSAY', 'ESSENTIAL', 'ESTABLISH', 'ESTATE', 'ESTIMATE', 'ETHICS', 'EVEN', 'EVENING', 'EVENT', 'EVENTUALLY',
+  'EVERY', 'EVERYONE', 'EVERYTHING', 'EVERYWHERE', 'EVIDENCE', 'EVIL', 'EXACT', 'EXAM', 'EXAMINE', 'EXAMPLE',
+  'EXCEED', 'EXCELLENT', 'EXCEPT', 'EXCESS', 'EXCHANGE', 'EXCITE', 'EXCUSE', 'EXERCISE', 'EXHAUST', 'EXHIBIT',
+  'EXIST', 'EXIT', 'EXPAND', 'EXPECT', 'EXPENSE', 'EXPERIENCE', 'EXPERIMENT', 'EXPERT', 'EXPLAIN', 'EXPLORE',
+  'EXPORT', 'EXPRESS', 'EXTEND', 'EXTRA', 'EXTREME', 'EYE', 'FACE', 'FACT', 'FACTOR', 'FACTORY', 'FAIL', 'FAIR',
+  'FAITH', 'FALL', 'FALSE', 'FAME', 'FAMILY', 'FAMOUS', 'FAN', 'FANCY', 'FAR', 'FARM', 'FASHION', 'FAST', 'FAT',
+  'FATE', 'FATHER', 'FAULT', 'FAVOR', 'FAVORITE', 'FEAR', 'FEATHER', 'FEATURE', 'FEBRUARY', 'FEDERAL', 'FEE',
+  'FEED', 'FEEL', 'FELLOW', 'FEMALE', 'FENCE', 'FESTIVAL', 'FETCH', 'FEVER', 'FEW', 'FICTION', 'FIELD', 'FIERCE',
+  'FIFTEEN', 'FIFTH', 'FIFTY', 'FIGHT', 'FIGURE', 'FILE', 'FILL', 'FILM', 'FINAL', 'FINANCE', 'FIND', 'FINE',
+  'FINGER', 'FINISH', 'FIRE', 'FIRM', 'FIRST', 'FISH', 'FIT', 'FIVE', 'FIX', 'FLAG', 'FLAME', 'FLASH', 'FLAT',
+  'FLAVOR', 'FLEE', 'FLEET', 'FLESH', 'FLEXIBLE', 'FLIGHT', 'FLOAT', 'FLOOD', 'FLOOR', 'FLOUR', 'FLOW', 'FLOWER',
+  'FLUENT', 'FLUID', 'FLY', 'FOCUS', 'FOG', 'FOLD', 'FOLK', 'FOLLOW', 'FOND', 'FOOD', 'FOOL', 'FOOT', 'FOR',
+  'FORCE', 'FOREIGN', 'FOREST', 'FORGET', 'FORK', 'FORM', 'FORMAL', 'FORMER', 'FORTUNE', 'FORWARD', 'FOUND',
+  'FOUR', 'FOX', 'FRAME', 'FREE', 'FREEDOM', 'FREEZE', 'FREQUENT', 'FRESH', 'FRIEND', 'FROM', 'FRONT', 'FROST',
+  'FRUIT', 'FUEL', 'FULL', 'FUN', 'FUNCTION', 'FUND', 'FUNNY', 'FUR', 'FURNITURE', 'FURTHER', 'FUTURE', 'GAIN',
+  'GALAXY', 'GALLERY', 'GAME', 'GAP', 'GARAGE', 'GARDEN', 'GAS', 'GATE', 'GATHER', 'GAVE', 'GAZE', 'GEAR', 'GEM',
+  'GENERAL', 'GENEROUS', 'GENIUS', 'GENTLE', 'GENTLEMAN', 'GENUINE', 'GESTURE', 'GET', 'GHOST', 'GIANT', 'GIFT',
+  'GIRL', 'GIVE', 'GIVEN', 'GLAD', 'GLANCE', 'GLASS', 'GLOBAL', 'GLOBE', 'GLORY', 'GLOVE', 'GLOW', 'GOAL',
+  'GOAT', 'GOD', 'GOLD', 'GOLDEN', 'GOLF', 'GONE', 'GOOD', 'GOODS', 'GOVERN', 'GRAB', 'GRACE', 'GRADE', 'GRAIN',
+  'GRAND', 'GRANT', 'GRAPE', 'GRAPH', 'GRASP', 'GRASS', 'GRATEFUL', 'GRAVE', 'GRAY', 'GREAT', 'GREEN', 'GREET',
+  'GREY', 'GRID', 'GRIEF', 'GRIN', 'GRIND', 'GRIP', 'GROCERY', 'GROUND', 'GROUP', 'GROW', 'GROWTH', 'GUARD',
+  'GUESS', 'GUEST', 'GUIDE', 'GUILT', 'GUITAR', 'GUN', 'GUY', 'HABIT', 'HAIR', 'HALF', 'HALL', 'HAND', 'HANDLE',
+  'HANDSOME', 'HANG', 'HAPPEN', 'HAPPY', 'HARBOR', 'HARD', 'HARDLY', 'HARM', 'HARVEST', 'HAT', 'HATE', 'HAVE',
+  'HAVEN', 'HAWK', 'HAZARD', 'HEAD', 'HEALTH', 'HEALTHY', 'HEAR', 'HEART', 'HEAT', 'HEAVEN', 'HEAVY', 'HEDGE',
+  'HEEL', 'HEIGHT', 'HELD', 'HELICOPTER', 'HELL', 'HELLO', 'HELP', 'HEN', 'HER', 'HERB', 'HERE', 'HERO', 'HERS',
+  'HIDE', 'HIGH', 'HIGHWAY', 'HILL', 'HIM', 'HINT', 'HIP', 'HIRE', 'HIS', 'HISTORY', 'HIT', 'HOBBY', 'HOLD',
+  'HOLE', 'HOLIDAY', 'HOLLOW', 'HOLY', 'HOME', 'HONEST', 'HONOR', 'HOOD', 'HOOK', 'HOPE', 'HORIZON', 'HORN',
+  'HORSE', 'HOSPITAL', 'HOST', 'HOT', 'HOTEL', 'HOUR', 'HOUSE', 'HOW', 'HOWEVER', 'HUGE', 'HUMAN', 'HUMOR',
+  'HUNDRED', 'HUNT', 'HURRY', 'HURT', 'HUSBAND', 'HUSH', 'HUT', 'HYBRID', 'ICE', 'ICON', 'IDEA', 'IDEAL',
+  'IDENTIFY', 'IGNORE', 'ILL', 'IMAGE', 'IMAGINE', 'IMMEDIATE', 'IMPACT', 'IMPORT', 'IMPORTANT', 'IMPOSE',
+  'IMPROVE', 'IN', 'INCH', 'INCIDENT', 'INCLUDE', 'INCOME', 'INCREASE', 'INDEED', 'INDEX', 'INDICATE', 'INDOOR',
+  'INDUSTRY', 'INFANT', 'INFORM', 'INJURE', 'INJURY', 'INK', 'INNER', 'INNOCENT', 'INPUT', 'INQUIRY', 'INSECT',
+  'INSIDE', 'INSIGHT', 'INSIST', 'INSPIRE', 'INSTALL', 'INSTANCE', 'INSTANT', 'INSTEAD', 'INSTRUMENT', 'INSULT',
+  'INSURE', 'INTEND', 'INTENSE', 'INTENT', 'INTEREST', 'INTERNAL', 'INTERNET', 'INTERPRET', 'INTERRUPT',
+  'INTERVAL', 'INTERVIEW', 'INTO', 'INTRODUCE', 'INVENT', 'INVEST', 'INVITE', 'INVOLVE', 'IRON', 'ISLAND',
+  'ISSUE', 'IT', 'ITEM', 'ITS', 'ITSELF', 'JACKET', 'JANUARY', 'JAW', 'JAZZ', 'JEALOUS', 'JEANS', 'JET', 'JEWEL',
+  'JOB', 'JOIN', 'JOINT', 'JOKE', 'JOURNAL', 'JOURNEY', 'JOY', 'JUDGE', 'JUICE', 'JULY', 'JUMP', 'JUNE', 'JUNIOR',
+  'JURY', 'JUST', 'JUSTICE', 'JUSTIFY', 'KEEN', 'KEEP', 'KEY', 'KICK', 'KID', 'KILL', 'KIND', 'KING', 'KINGDOM',
+  'KISS', 'KITCHEN', 'KITE', 'KNEE', 'KNEW', 'KNIFE', 'KNOCK', 'KNOW', 'KNOWLEDGE', 'LAB', 'LABEL', 'LABOR',
+  'LACK', 'LADDER', 'LADY', 'LAKE', 'LAMP', 'LAND', 'LANDSCAPE', 'LANE', 'LANGUAGE', 'LAP', 'LARGE', 'LARGELY',
+  'LAST', 'LATE', 'LATER', 'LATTER', 'LAUGH', 'LAUNCH', 'LAW', 'LAWN', 'LAWYER', 'LAY', 'LAYER', 'LAZY', 'LEAD',
+  'LEADER', 'LEAF', 'LEAGUE', 'LEAN', 'LEARN', 'LEAST', 'LEATHER', 'LEAVE', 'LECTURE', 'LEFT', 'LEG', 'LEGAL',
+  'LEGEND', 'LEMON', 'LEND', 'LENGTH', 'LENS', 'LESS', 'LESSON', 'LET', 'LETTER', 'LEVEL', 'LIBERAL', 'LIBERTY',
+  'LIBRARY', 'LICENSE', 'LIE', 'LIFE', 'LIFT', 'LIGHT', 'LIKE', 'LIKELY', 'LILY', 'LIMIT', 'LINE', 'LINK',
+  'LION', 'LIP', 'LIQUID', 'LIST', 'LISTEN', 'LITERATURE', 'LITTLE', 'LIVE', 'LIVES', 'LOAD', 'LOAN', 'LOCAL',
+  'LOCATE', 'LOCK', 'LOG', 'LOGIC', 'LONELY', 'LONG', 'LOOK', 'LOOSE', 'LORD', 'LOSE', 'LOSS', 'LOST', 'LOT',
+  'LOUD', 'LOVE', 'LOW', 'LOYAL', 'LUCK', 'LUGGAGE', 'LUNCH', 'LUNG', 'MACHINE', 'MAD', 'MAGAZINE', 'MAGIC',
+  'MAIL', 'MAIN', 'MAINTAIN', 'MAJOR', 'MAKE', 'MALE', 'MALL', 'MAN', 'MANAGE', 'MANNER', 'MANY', 'MAP', 'MARCH',
+  'MARGIN', 'MARK', 'MARKET', 'MARRIAGE', 'MARRIED', 'MARRY', 'MASS', 'MASTER', 'MATCH', 'MATE', 'MATERIAL',
+  'MATH', 'MATTER', 'MAY', 'MAYBE', 'MAYOR', 'MEAL', 'MEAN', 'MEANING', 'MEANTIME', 'MEASURE', 'MEAT', 'MEDIA',
+  'MEDICAL', 'MEDICINE', 'MEDIUM', 'MEET', 'MEETING', 'MEMBER', 'MEMORY', 'MENTAL', 'MENTION', 'MENU', 'MERE',
+  'MERELY', 'MESS', 'MESSAGE', 'METAL', 'METHOD', 'MIDDLE', 'MIGHT', 'MILD', 'MILE', 'MILK', 'MILL', 'MIND',
+  'MINE', 'MINERAL', 'MINIMUM', 'MINOR', 'MINUTE', 'MIRROR', 'MISS', 'MISTAKE', 'MIX', 'MODE', 'MODEL', 'MODERN',
+  'MODEST', 'MOMENT', 'MONEY', 'MONITOR', 'MONKEY', 'MONTH', 'MOOD', 'MOON', 'MORAL', 'MORE', 'MORNING', 'MOST',
+  'MOTHER', 'MOTION', 'MOTOR', 'MOUNTAIN', 'MOUSE', 'MOUTH', 'MOVE', 'MOVEMENT', 'MOVIE', 'MUCH', 'MUD', 'MULE',
+  'MULTIPLE', 'MURDER', 'MUSCLE', 'MUSEUM', 'MUSIC', 'MUST', 'MUTUAL', 'MY', 'MYSELF', 'MYSTERY', 'NAIL', 'NAKED',
+  'NAME', 'NARROW', 'NATION', 'NATIONAL', 'NATIVE', 'NATURAL', 'NATURE', 'NAVY', 'NEAR', 'NEARLY', 'NEAT',
+  'NECESSARY', 'NECK', 'NEED', 'NEEDLE', 'NEIGHBOR', 'NEITHER', 'NERVE', 'NEST', 'NET', 'NETWORK', 'NEUTRAL',
+  'NEVER', 'NEW', 'NEWS', 'NEXT', 'NICE', 'NICKEL', 'NIGHT', 'NINE', 'NO', 'NOBLE', 'NOBODY', 'NOD', 'NOISE',
+  'NONE', 'NOON', 'NOR', 'NORMAL', 'NORTH', 'NOSE', 'NOT', 'NOTE', 'NOTHING', 'NOTICE', 'NOTION', 'NOVEL',
+  'NOVEMBER', 'NOW', 'NUCLEAR', 'NUMBER', 'NURSE', 'NUT', 'OBJECT', 'OBLIGE', 'OBSERVE', 'OBTAIN', 'OBVIOUS',
+  'OCCASION', 'OCCUPY', 'OCEAN', 'OCTOBER', 'ODD', 'OF', 'OFF', 'OFFEND', 'OFFER', 'OFFICE', 'OFFICER', 'OFFICIAL',
+  'OFTEN', 'OIL', 'OLD', 'ON', 'ONCE', 'ONE', 'ONLY', 'ONTO', 'OPEN', 'OPENING', 'OPERATE', 'OPINION', 'OPPONENT',
+  'OPPORTUNITY', 'OPPOSE', 'OPTION', 'OR', 'ORANGE', 'ORDER', 'ORDINARY', 'ORGAN', 'ORIGIN', 'OTHER', 'OTHERWISE',
+  'OUGHT', 'OUR', 'OURS', 'OUT', 'OUTCOME', 'OUTDOOR', 'OUTER', 'OUTLINE', 'OUTPUT', 'OUTSIDE', 'OUTSTANDING',
+  'OVEN', 'OVER', 'OVERALL', 'OVERCOME', 'OWE', 'OWN', 'OWNER', 'PACE', 'PACK', 'PACKAGE', 'PAGE', 'PAIN',
+  'PAINT', 'PAIR', 'PALACE', 'PALE', 'PANEL', 'PANIC', 'PAPER', 'PARADE', 'PARENT', 'PARK', 'PART', 'PARTICULAR',
+  'PARTLY', 'PARTNER', 'PARTY', 'PASS', 'PASSAGE', 'PASSENGER', 'PASSION', 'PAST', 'PATH', 'PATIENCE', 'PATIENT',
+  'PATTERN', 'PAUSE', 'PAY', 'PEACE', 'PEAK', 'PEAR', 'PEER', 'PEN', 'PENCIL', 'PEOPLE', 'PEPPER', 'PER', 'PERFECT',
+  'PERFORM', 'PERHAPS', 'PERIOD', 'PERMANENT', 'PERMIT', 'PERSON', 'PERSONAL', 'PERSUADE', 'PET', 'PHASE',
+  'PHENOMENON', 'PHILOSOPHY', 'PHONE', 'PHOTO', 'PHRASE', 'PHYSICAL', 'PIANO', 'PICK', 'PICTURE', 'PIECE', 'PIG',
+  'PILE', 'PILOT', 'PIN', 'PINK', 'PIPE', 'PITCH', 'PITY', 'PLACE', 'PLAIN', 'PLAN', 'PLANE', 'PLANET', 'PLANT',
+  'PLASTIC', 'PLATE', 'PLATFORM', 'PLAY', 'PLAYER', 'PLEASANT', 'PLEASE', 'PLEASURE', 'PLENTY', 'PLOT', 'PLUS',
+  'POCKET', 'POEM', 'POET', 'POETRY', 'POINT', 'POISON', 'POLICE', 'POLICY', 'POLITE', 'POLITICAL', 'POLLUTION',
+  'POND', 'POOL', 'POOR', 'POPULAR', 'POPULATION', 'PORT', 'PORTION', 'PORTRAIT', 'POSE', 'POSITION', 'POSITIVE',
+  'POSSESS', 'POSSIBLE', 'POST', 'POT', 'POTATO', 'POTENTIAL', 'POUND', 'POUR', 'POWDER', 'POWER', 'POWERFUL',
+  'PRACTICAL', 'PRACTICE', 'PRAISE', 'PRAY', 'PRAYER', 'PRECISE', 'PREDICT', 'PREFER', 'PREPARE', 'PRESENT',
+  'PRESIDENT', 'PRESS', 'PRESSURE', 'PRETEND', 'PRETTY', 'PREVENT', 'PREVIOUS', 'PRICE', 'PRIDE', 'PRIEST',
+  'PRIMARY', 'PRIME', 'PRINCE', 'PRINCIPLE', 'PRINT', 'PRIOR', 'PRISON', 'PRIVATE', 'PRIZE', 'PROBABLY', 'PROBLEM',
+  'PROCEDURE', 'PROCEED', 'PROCESS', 'PRODUCE', 'PRODUCT', 'PROFESSION', 'PROFESSOR', 'PROFILE', 'PROFIT',
+  'PROGRAM', 'PROGRESS', 'PROJECT', 'PROMISE', 'PROMPT', 'PROOF', 'PROPER', 'PROPERTY', 'PROPOSAL', 'PROPOSE',
+  'PROSPECT', 'PROTECT', 'PROUD', 'PROVE', 'PROVIDE', 'PUBLIC', 'PUBLISH', 'PULL', 'PULSE', 'PUMP', 'PUNCH',
+  'PUNISH', 'PUPIL', 'PURE', 'PURPLE', 'PURPOSE', 'PURSUE', 'PUSH', 'PUT', 'QUALITY', 'QUANTITY', 'QUARTER',
+  'QUEEN', 'QUESTION', 'QUICK', 'QUIET', 'QUITE', 'QUOTE', 'RACE', 'RADIO', 'RAIL', 'RAIN', 'RAISE', 'RANGE',
+  'RANK', 'RAPID', 'RARE', 'RATE', 'RATHER', 'RAW', 'REACH', 'REACT', 'READ', 'READY', 'REAL', 'REALITY',
+  'REALIZE', 'REALLY', 'REASON', 'RECEIVE', 'RECENT', 'RECOGNIZE', 'RECORD', 'RECOVER', 'RED', 'REDUCE', 'REFER',
+  'REFLECT', 'REFORM', 'REFUSE', 'REGARD', 'REGION', 'REGULAR', 'REGULATE', 'REJECT', 'RELATE', 'RELAX', 'RELEASE',
+  'RELEVANT', 'RELIEF', 'RELIGION', 'RELY', 'REMAIN', 'REMARK', 'REMEMBER', 'REMIND', 'REMOTE', 'REMOVE', 'RENT',
+  'REPAIR', 'REPEAT', 'REPLACE', 'REPLY', 'REPORT', 'REPRESENT', 'REQUEST', 'REQUIRE', 'RESCUE', 'RESEARCH',
+  'RESERVE', 'RESIST', 'RESOLVE', 'RESORT', 'RESOURCE', 'RESPECT', 'RESPOND', 'RESPONSE', 'REST', 'RESULT',
+  'RETAIN', 'RETIRE', 'RETURN', 'REVEAL', 'REVENUE', 'REVIEW', 'REWARD', 'RICE', 'RICH', 'RIDE', 'RIDGE',
+  'RIGHT', 'RING', 'RISE', 'RISK', 'RIVER', 'ROAD', 'ROAR', 'ROAST', 'ROCK', 'ROLE', 'ROLL', 'ROMANTIC', 'ROOF',
+  'ROOM', 'ROOT', 'ROPE', 'ROSE', 'ROUGH', 'ROUND', 'ROUTE', 'ROW', 'ROYAL', 'RUB', 'RUDE', 'RUIN', 'RULE',
+  'RUN', 'RURAL', 'RUSH', 'SACRED', 'SAD', 'SAFE', 'SAFETY', 'SAID', 'SAIL', 'SAINT', 'SAKE', 'SALAD', 'SALE',
+  'SALT', 'SAME', 'SAMPLE', 'SAND', 'SATISFY', 'SAVE', 'SAY', 'SCALE', 'SCAN', 'SCARCE', 'SCENE', 'SCHEME',
+  'SCHOOL', 'SCIENCE', 'SCOPE', 'SCORE', 'SCRAP', 'SCREAM', 'SCREEN', 'SCRIPT', 'SEA', 'SEAL', 'SEARCH',
+  'SEASON', 'SEAT', 'SECOND', 'SECRET', 'SECTION', 'SECTOR', 'SECURE', 'SEE', 'SEED', 'SEEK', 'SEEM', 'SEIZE',
+  'SELECT', 'SELF', 'SELL', 'SEND', 'SENIOR', 'SENSE', 'SENSITIVE', 'SENTENCE', 'SEPARATE', 'SEPTEMBER', 'SERIES',
+  'SERIOUS', 'SERVE', 'SERVICE', 'SESSION', 'SET', 'SETTLE', 'SEVEN', 'SEVERAL', 'SEVERE', 'SEW', 'SEX', 'SHADE',
+  'SHADOW', 'SHAKE', 'SHALL', 'SHAME', 'SHAPE', 'SHARE', 'SHARK', 'SHARP', 'SHE', 'SHEEP', 'SHEET', 'SHELF',
+  'SHELL', 'SHELTER', 'SHIFT', 'SHINE', 'SHIP', 'SHIRT', 'SHOCK', 'SHOE', 'SHOOT', 'SHOP', 'SHORE', 'SHORT',
+  'SHOT', 'SHOULD', 'SHOULDER', 'SHOUT', 'SHOW', 'SHOWER', 'SHUT', 'SHY', 'SICK', 'SIDE', 'SIGHT', 'SIGN',
+  'SIGNAL', 'SIGNIFICANT', 'SILENCE', 'SILENT', 'SILK', 'SILLY', 'SILVER', 'SIMILAR', 'SIMPLE', 'SINCE', 'SING',
+  'SINGLE', 'SINK', 'SIR', 'SISTER', 'SIT', 'SITE', 'SITUATION', 'SIX', 'SIZE', 'SKILL', 'SKIN', 'SKIRT', 'SKY',
+  'SLEEP', 'SLICE', 'SLIDE', 'SLIGHT', 'SLIM', 'SLIP', 'SLOPE', 'SLOW', 'SMALL', 'SMART', 'SMELL', 'SMILE',
+  'SMOKE', 'SMOOTH', 'SNAKE', 'SNOW', 'SO', 'SOAP', 'SOCIAL', 'SOCIETY', 'SOCK', 'SOFT', 'SOIL', 'SOLDIER',
+  'SOLID', 'SOLUTION', 'SOLVE', 'SOME', 'SOMEBODY', 'SOMEONE', 'SOMETHING', 'SOMETIMES', 'SON', 'SONG', 'SOON',
+  'SORRY', 'SORT', 'SOUL', 'SOUND', 'SOUP', 'SOURCE', 'SOUTH', 'SPACE', 'SPARE', 'SPEAK', 'SPECIAL', 'SPECIES',
+  'SPECIFIC', 'SPEECH', 'SPEED', 'SPELL', 'SPEND', 'SPIRIT', 'SPITE', 'SPLIT', 'SPOKE', 'SPORT', 'SPOT', 'SPRAY',
+  'SPREAD', 'SPRING', 'SQUARE', 'STABLE', 'STAFF', 'STAGE', 'STAIR', 'STAKE', 'STAMP', 'STAND', 'STANDARD',
+  'STAR', 'START', 'STATE', 'STATEMENT', 'STATION', 'STATUS', 'STAY', 'STEADY', 'STEAK', 'STEAL', 'STEAM',
+  'STEEL', 'STEEP', 'STEER', 'STEP', 'STICK', 'STILL', 'STOCK', 'STOMACH', 'STONE', 'STOOD', 'STOP', 'STORE',
+  'STORM', 'STORY', 'STOVE', 'STRAIGHT', 'STRANGE', 'STRATEGY', 'STREAM', 'STREET', 'STRENGTH', 'STRESS',
+  'STRETCH', 'STRICT', 'STRIKE', 'STRING', 'STRIP', 'STROKE', 'STRONG', 'STRUCTURE', 'STRUGGLE', 'STUDENT',
+  'STUDIO', 'STUDY', 'STUFF', 'STUPID', 'STYLE', 'SUBJECT', 'SUBMIT', 'SUBSTANCE', 'SUBTLE', 'SUCCEED', 'SUCCESS',
+  'SUCH', 'SUDDEN', 'SUFFER', 'SUGAR', 'SUGGEST', 'SUIT', 'SUITABLE', 'SUM', 'SUMMER', 'SUN', 'SUPER', 'SUPPLY',
+  'SUPPORT', 'SUPPOSE', 'SURE', 'SURFACE', 'SURPRISE', 'SURROUND', 'SURVEY', 'SURVIVE', 'SUSPECT', 'SWALLOW',
+  'SWAMP', 'SWAN', 'SWAP', 'SWEAR', 'SWEAT', 'SWEEP', 'SWEET', 'SWELL', 'SWIM', 'SWING', 'SWITCH', 'SWORD',
+  'SYMBOL', 'SYMPATHY', 'SYSTEM', 'TABLE', 'TAIL', 'TAKE', 'TALE', 'TALK', 'TALL', 'TANK', 'TAPE', 'TARGET',
+  'TASK', 'TASTE', 'TAX', 'TEA', 'TEACH', 'TEACHER', 'TEAM', 'TEAR', 'TECHNICAL', 'TECHNIQUE', 'TEEN', 'TELL',
+  'TEMPERATURE', 'TEMPLE', 'TEMPORARY', 'TEN', 'TEND', 'TENT', 'TERM', 'TERRIBLE', 'TEST', 'TEXT', 'THAN',
+  'THANK', 'THAT', 'THE', 'THEIR', 'THEM', 'THEME', 'THEN', 'THEORY', 'THERE', 'THESE', 'THEY', 'THICK',
+  'THIN', 'THING', 'THINK', 'THIRD', 'THIS', 'THOROUGH', 'THOSE', 'THOUGH', 'THOUGHT', 'THOUSAND', 'THREAT',
+  'THREE', 'THROAT', 'THROUGH', 'THROW', 'THUMB', 'THUNDER', 'THUS', 'TICKET', 'TIDE', 'TIE', 'TIGHT', 'TILL',
+  'TIME', 'TIN', 'TINY', 'TIP', 'TIRE', 'TIRED', 'TISSUE', 'TITLE', 'TO', 'TOAST', 'TOBACCO', 'TODAY', 'TOE',
+  'TOGETHER', 'TOILET', 'TOLD', 'TOLERATE', 'TOMATO', 'TOMORROW', 'TONE', 'TONGUE', 'TONIGHT', 'TOO', 'TOOK',
+  'TOOL', 'TOOTH', 'TOP', 'TOPIC', 'TOTAL', 'TOUCH', 'TOUGH', 'TOUR', 'TOWARD', 'TOWER', 'TOWN', 'TOY', 'TRACE',
+  'TRACK', 'TRADE', 'TRADITION', 'TRAFFIC', 'TRAIL', 'TRAIN', 'TRANSFER', 'TRANSPORT', 'TRAVEL', 'TREAT',
+  'TREE', 'TREND', 'TRIAL', 'TRIBE', 'TRICK', 'TRIP', 'TROOP', 'TROUBLE', 'TRUCK', 'TRUE', 'TRUST', 'TRUTH',
+  'TRY', 'TUBE', 'TUESDAY', 'TUNE', 'TUNNEL', 'TURN', 'TWELVE', 'TWENTY', 'TWICE', 'TWIN', 'TWO', 'TYPE',
+  'TYPICAL', 'UGLY', 'ULTIMATE', 'UNCLE', 'UNDER', 'UNDERSTAND', 'UNION', 'UNIQUE', 'UNIT', 'UNITED', 'UNIVERSE',
+  'UNIVERSITY', 'UNLESS', 'UNTIL', 'UP', 'UPON', 'UPPER', 'UPSET', 'URBAN', 'URGE', 'US', 'USE', 'USED', 'USEFUL',
+  'USUAL', 'USUALLY', 'UTILITY', 'VACATION', 'VALID', 'VALLEY', 'VALUABLE', 'VALUE', 'VAN', 'VARIOUS', 'VARY',
+  'VAST', 'VEHICLE', 'VENTURE', 'VERB', 'VERY', 'VESSEL', 'VETERAN', 'VIA', 'VICTIM', 'VICTORY', 'VIDEO',
+  'VIEW', 'VILLAGE', 'VIOLENCE', 'VIRGIN', 'VIRTUAL', 'VIRUS', 'VISIBLE', 'VISION', 'VISIT', 'VISITOR', 'VITAL',
+  'VIVID', 'VOCAL', 'VOICE', 'VOLUME', 'VOTE', 'VOYAGE', 'WAGE', 'WAIT', 'WAKE', 'WALK', 'WALL', 'WANDER',
+  'WANT', 'WAR', 'WARD', 'WARM', 'WARN', 'WASH', 'WASTE', 'WATCH', 'WATER', 'WAVE', 'WAY', 'WE', 'WEAK',
+  'WEALTH', 'WEAPON', 'WEAR', 'WEATHER', 'WEAVE', 'WEB', 'WEDDING', 'WEEK', 'WEEKEND', 'WEIGH', 'WEIRD', 'WELCOME',
+  'WELL', 'WENT', 'WERE', 'WEST', 'WET', 'WHALE', 'WHAT', 'WHEAT', 'WHEEL', 'WHEN', 'WHERE', 'WHETHER', 'WHICH',
+  'WHILE', 'WHISPER', 'WHITE', 'WHO', 'WHOLE', 'WHOSE', 'WHY', 'WIDE', 'WIDOW', 'WIDTH', 'WILD', 'WILL',
+  'WIN', 'WIND', 'WINDOW', 'WINE', 'WING', 'WINNER', 'WINTER', 'WIPE', 'WIRE', 'WISE', 'WISH', 'WITH', 'WITHIN',
+  'WITHOUT', 'WITNESS', 'WOLF', 'WOMAN', 'WOMEN', 'WONDER', 'WOOD', 'WOODEN', 'WOOL', 'WORD', 'WORK', 'WORKER',
+  'WORLD', 'WORRY', 'WORSE', 'WORST', 'WORTH', 'WOULD', 'WOUND', 'WRAP', 'WRIST', 'WRITE', 'WRITER', 'WRONG',
+  'YARD', 'YEAR', 'YELLOW', 'YES', 'YET', 'YIELD', 'YOU', 'YOUNG', 'YOUR', 'YOUTH', 'ZERO', 'ZONE', 'ZOOM',
+];
+
+export const WORD_SET = new Set(WORDS);
+
+/** A trie over WORDS: findWordPath walks the grid once instead of trying each word. */
+export function buildTrie() {
+  const root = { word: null, next: new Map() };
+  for (const word of WORDS) {
+    let node = root;
+    for (const ch of word) {
+      if (!node.next.has(ch)) node.next.set(ch, { word: null, next: new Map() });
+      node = node.next.get(ch);
+    }
+    node.word = word;
+  }
+  return root;
+}
+
+/**
+ * Find one spellable word on the grid as an orthogonal path (no tile twice),
+ * preferring longer words. `grid` is rows of tiles-or-null; a tile is {letter}.
+ * Returns an array of {row, col} or null.
+ */
+export function findWordPath(grid, trie, minLen = 3, maxLen = 8) {
+  const rows = grid.length;
+  const cols = grid[0].length;
+  let best = null;
+  const used = Array.from({ length: rows }, () => new Array(cols).fill(false));
+  const path = [];
+  function dfs(row, col, node) {
+    const tile = grid[row][col];
+    if (!tile) return;
+    const next = node.next.get(tile.letter);
+    if (!next) return;
+    used[row][col] = true;
+    path.push({ row, col });
+    if (next.word && path.length >= minLen && (!best || path.length > best.length)) {
+      best = [...path];
+    }
+    if (path.length < maxLen) {
+      const dirs = [[1, 0], [-1, 0], [0, 1], [0, -1]];
+      for (const [dr, dc] of dirs) {
+        const r = row + dr;
+        const c = col + dc;
+        if (r >= 0 && r < rows && c >= 0 && c < cols && !used[r][c]) dfs(r, c, next);
+      }
+    }
+    path.pop();
+    used[row][col] = false;
+  }
+  for (let r = 0; r < rows; r += 1) {
+    for (let c = 0; c < cols; c += 1) dfs(r, c, trie);
+  }
+  return best;
+}
+
+/**
+ * Generous rain: for every two-letter word start, the letters that can follow
+ * it as a third letter. The rain consults this so it sometimes drops exactly
+ * the letter an adjacent pair on the board is waiting for.
+ */
+export const PREFIX_FOLLOW = (() => {
+  const map = new Map();
+  for (const word of WORDS) {
+    if (word.length < 3) continue;
+    const key = word.slice(0, 2);
+    if (!map.has(key)) map.set(key, new Set());
+    map.get(key).add(word[2]);
+  }
+  const out = new Map();
+  for (const [key, set] of map) out.set(key, [...set]);
+  return out;
+})();
