@@ -9,7 +9,7 @@
 // here reaches the network and nothing is built, so two runs over the same
 // entry produce the same bytes.
 
-import { cpSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { chmodSync, cpSync, lstatSync, mkdirSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -30,10 +30,31 @@ const dossierLimits = {
 // The destination, from the environment, defaulting to the platform's /output.
 const destination = resolve(process.env.MAKEFUN_OUTPUT_DIR ?? '/output');
 
+// A stale tree copied out of the read-only repository is itself read-only
+// (directories 0555, files 0444), so it must be made writable before it can
+// be removed: unlinking a file needs write permission on its parent
+// directory. Symlinks are left alone, since removing one needs no write
+// permission on the link itself, only on its parent.
+function makeRemovable(path: string): void {
+  const stat = lstatSync(path);
+  if (stat.isSymbolicLink()) return;
+  if (stat.isDirectory()) {
+    for (const entry of readdirSync(path)) makeRemovable(join(path, entry));
+  }
+  chmodSync(path, stat.isDirectory() ? 0o755 : 0o644);
+}
+
 // Start from an empty folder so a stale file from an earlier run can never
-// survive into this one and make two runs differ.
-rmSync(destination, { recursive: true, force: true });
+// survive into this one and make two runs differ. The destination itself is
+// never removed, renamed or recreated: in the scorer's sandbox /output is a
+// mount point owned by root, and removing it fails with EACCES. It starts
+// empty there, so clearing means removing only the entries inside it.
 mkdirSync(destination, { recursive: true });
+for (const entry of readdirSync(destination)) {
+  const path = join(destination, entry);
+  makeRemovable(path);
+  rmSync(path, { recursive: true, force: true });
+}
 
 // Mirror the two handed-in trees. cpSync copies in readdir order, which is
 // stable for a fixed tree, and file contents are what the dossier hashes,
